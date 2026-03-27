@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio- Vedika Tuljan Chavan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+
+/* Main Section */
+.edu-section {
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* Top Circle */
+.edu-top {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(135deg,#0d6efd,#6610f2);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+}
+
+/* Vertical Line */
+.edu-line {
+  width: 4px;
+  height: 50px;
+  background: #ccc;
+  margin: auto;
+}
+
+/* Horizontal Line */
+.edu-horizontal {
+  width: 80%;
+  height: 4px;
+  background: #ccc;
+  margin: auto;
+}
+
+/* Row */
+.edu-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Card Box */
+.edu-card {
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  margin: 15px;
+}
+
+/* Gradient Colors */
+.card1 {
+  background: linear-gradient(135deg,#0d6efd,#0dcaf0);
+}
+
+.card2 {
+  background: linear-gradient(135deg,#198754,#20c997);
+}
+
+.card3 {
+  background: linear-gradient(135deg,#6f42c1,#d63384);
+}
+
+/* Circle Icon */
+.edu-icon {
+  width: 60px;
+  height: 60px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+/* Progress */
+.edu-card .progress {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .edu-horizontal{
+    display:none;
+  }
+}
+
+</style>
+
+
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Vedika Tuljan Chavan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item text-white">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="education.html">Education</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="skills.html">Skills</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="portfolio.html">Portfolio</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="contactme.html">Contact Me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!---end of navigation--->
+
+
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://picsum.photos/1500/500?random=1" class="d-block w-70" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1500/500?random=2" class="d-block w-70" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1500/500?random=3" class="d-block w-70" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--end of slides-->
+
+<div class="container-fluid" id="About" style="background-color: rgb(90, 106, 148);">
+    <div class="container my-5">
+    <div class="row align-items-center">
+    
+    <!-- Left Side Image -->
+    <div class="col-md-6 text-center">
+      <img src="https://wallpapercave.com/wp/wp7744107.jpg" class="img-fluid rounded" alt="about image">
+    </div>
+
+    <!-- Right Side Content -->
+    <div class="col-md-6">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am Vedika Tuljan Chavan. I am passionate about web development 
+        and designing beautiful websites. I love creating responsive and user-friendly designs.
+      </p>
+      <button class="btn btn-dark">Contact Me</button>
+    </div>
+
+  </div>
+</div>
+    </div>
+</div>
+
+
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  <p class="mb-0">© 2026 Developed by Vedika Tuljan Chavan</p>
+</footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

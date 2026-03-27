@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio- Vedika Tuljan Chavan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+
+/* Main Section */
+.edu-section {
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* Top Circle */
+.edu-top {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(135deg,#0d6efd,#6610f2);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+}
+
+/* Vertical Line */
+.edu-line {
+  width: 4px;
+  height: 50px;
+  background: #ccc;
+  margin: auto;
+}
+
+/* Horizontal Line */
+.edu-horizontal {
+  width: 80%;
+  height: 4px;
+  background: #ccc;
+  margin: auto;
+}
+
+/* Row */
+.edu-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Card Box */
+.edu-card {
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  margin: 15px;
+}
+
+/* Gradient Colors */
+.card1 {
+  background: linear-gradient(135deg,#0d6efd,#0dcaf0);
+}
+
+.card2 {
+  background: linear-gradient(135deg,#198754,#20c997);
+}
+
+.card3 {
+  background: linear-gradient(135deg,#6f42c1,#d63384);
+}
+
+/* Circle Icon */
+.edu-icon {
+  width: 60px;
+  height: 60px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+/* Progress */
+.edu-card .progress {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .edu-horizontal{
+    display:none;
+  }
+}
+
+</style>
+
+
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Vedika Tuljan Chavan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item text-white">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="education.html">Education</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="skills.html">Skills</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="portfolio.html">Portfolio</a>
+        </li>
+        <li class="nav-item text-white">
+          <a class="nav-link" href="contactme.html">Contact Me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!---end of navigation--->
+
+
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://picsum.photos/1500/500?random=1" class="d-block w-70" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1500/500?random=2" class="d-block w-70" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://picsum.photos/1500/500?random=3" class="d-block w-70" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--end of slides-->
+
+<div class="container-fluid" id="About" style="background-color: rgb(90, 106, 148);">
+    <div class="container my-5">
+    <div class="row align-items-center">
+    
+    <!-- Left Side Image -->
+    <div class="col-md-6 text-center">
+      <img src="https://wallpapercave.com/wp/wp7744107.jpg" class="img-fluid rounded" alt="about image">
+    </div>
+
+    <!-- Right Side Content -->
+    <div class="col-md-6">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am Vedika Tuljan Chavan. I am passionate about web development 
+        and designing beautiful websites. I love creating responsive and user-friendly designs.
+      </p>
+      <button class="btn btn-dark">Contact Me</button>
+    </div>
+
+  </div>
+</div>
+    </div>
+</div>
+
+
+<!-- SKILLS SECTION -->
+<div class="container-fluid gap "id="Skills" style="background-color: rgb(119, 109, 109);">
+<div class="container mt-5">
+  <h2 class="text-center">My Skills</h2>
+
+  <div class="row text-center mt-4">
+
+    <div class="col-md-3 ">
+     <div class="bg-light p-3 rounded">
+       <i class="bi bi-filetype-html fs-1"></i>
+       <h5>HTML</h5>
+       <p>Basic web page structure</p>
+     </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="bg-light p-3 rounded">
+        <i class="bi bi-filetype-css fs-1"></i>
+        <h5>CSS</h5>
+        <p>Simple styling and layout</p>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="bg-light p-3 rounded">
+       <i class="bi bi-filetype-js fs-1"></i>
+       <h5>JavaScript</h5>
+       <p>Basic interactivity</p>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="bg-light p-3 rounded">
+       <i class="bi bi-bootstrap fs-1"></i>
+       <h5>Bootstrap</h5>
+       <p>Responsive design</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+<!--end of skills-->
+
+<!--start of education-->
+<div class="container-fluid gap "id="Education" >
+<div class="container edu-section">
+
+  <h2>Education</h2>
+
+  <!-- Top Circle -->
+  <div class="edu-top">
+    <i class="bi bi-person-circle fs-2"></i>
+    <h6>My Journey</h6>
+  </div>
+
+  <div class="edu-line"></div>
+  <div class="edu-horizontal"></div>
+
+  <!-- Cards -->
+  <div class="edu-row">
+
+    <!-- SSLC -->
+    <div class="edu-card card1">
+      <div class="edu-icon">
+        <i class="bi bi-mortarboard"></i>
+      </div>
+      <h5>SSLC</h5>
+      <p>Aradhana School</p>
+      <p>65%</p>
+
+      <div class="progress">
+        <div class="progress-bar bg-light text-dark" style="width:65%">65%</div>
+      </div>
+    </div>
+
+    <!-- PUC -->
+    <div class="edu-card card2">
+      <div class="edu-icon">
+        <i class="bi bi-building"></i>
+      </div>
+      <h5>PUC</h5>
+      <p>Aradhana College</p>
+      <p>88.6%</p>
+
+      <div class="progress">
+        <div class="progress-bar bg-light text-dark" style="width:88%">88.6%</div>
+      </div>
+    </div>
+
+    <!-- DEGREE -->
+    <div class="edu-card card3">
+      <div class="edu-icon">
+        <i class="bi bi-award"></i>
+      </div>
+      <h5>BCA (6th Sem)</h5>
+      <p>Internship: Digisnare</p>
+      <p>Progress: 90%</p>
+
+      <div class="progress">
+        <div class="progress-bar bg-light text-dark" style="width:90%">90%</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
+<!--end of education-->
+
+<!-- PORTFOLIO SECTION -->
+<div class="container-fluid gap" id="Portfolio" style="background-color: rgb(119, 109, 109);">
+<div class="container mt-5">
+  <h2 class="text-center">My Portfolio</h2>
+
+  <div class="row text-center mt-4">
+
+    <!-- Project 1 -->
+    <div class="col-md-3 col-sm-6 mb-3">
+      <div class="bg-light border rounded p-3">
+        <i class="bi bi-laptop fs-1"></i>
+        <h5>Project 1</h5>
+        <p>Simple Website Design</p>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="col-md-3 col-sm-6 mb-3">
+      <div class="bg-light border rounded p-3">
+        <i class="bi bi-code-slash fs-1"></i>
+        <h5>Project 2</h5>
+        <p>JavaScript Form Validation</p>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="col-md-3 col-sm-6 mb-3">
+      <div class="bg-light border rounded p-3">
+        <i class="bi bi-phone fs-1"></i>
+        <h5>Project 3</h5>
+        <p>Responsive Mobile Layout</p>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="col-md-3 col-sm-6 mb-3">
+      <div class="bg-light border rounded p-3">
+        <i class="bi bi-globe fs-1"></i>
+        <h5>Project 4</h5>
+        <p>Portfolio Website</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+<!--end of portfolio-->
+
+<!-- CONTACT SECTION -->
+ <div class="container-fluid gap" id="Contact Me" style="background-color: rgb(119, 109, 109);"></div>
+<div class="container mt-5">
+  <h2 class="text-center">Contact Me</h2>
+
+  <div class="row mt-4">
+
+    <!-- MAP BOX -->
+    <div class="col-md-6 mb-4">
+      <div class="border rounded p-2">
+        <iframe 
+          src="https://maps.google.com/maps?q=Shahabazar,Kalaburagi,Karnataka&z=15&output=embed"
+          width="100%"
+          height="300" 
+          style="border:0;">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- DETAILS + FORM BOX -->
+    <div class="col-md-6 mb-4">
+      <div class="border rounded p-3">
+
+        <div class="row">
+
+          <!-- ADDRESS -->
+          <div class="col-md-6">
+            <h5>Address</h5>
+            <p>Vedika Tuljan Chavan</p>
+            <p>Shabazar Kalaburagi, Karnataka</p>
+            <p>India</p>
+            <p><strong>Phone:</strong> 9876543210</p>
+            <p><strong>Email:</strong> vedika@email.com</p>
+          </div>
+
+          <!-- FORM -->
+          <div class="col-md-6">
+            <h5>Send Message</h5>
+
+            <form>
+              <div class="mb-2">
+                <input type="text" class="form-control" placeholder="Name">
+              </div>
+
+              <div class="mb-2">
+                <input type="email" class="form-control" placeholder="Email">
+              </div>
+
+              <div class="mb-2">
+                <input type="text" class="form-control" placeholder="Phone Number">
+              </div>
+
+              <div class="mb-2">
+                <textarea class="form-control" rows="3" placeholder="Message"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-sm">Send</button>
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  <p class="mb-0">© 2026 Developed by Vedika Tuljan Chavan</p>
+</footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
